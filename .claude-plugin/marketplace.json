@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "athenaeum-claude-plugin",
+  "description": "Self-hosted marketplace for the athenaeum Claude Code plugin.",
+  "owner": {
+    "name": "Kromatic Innovation",
+    "email": "open-source@kromatic.com"
+  },
+  "plugins": [
+    {
+      "name": "athenaeum",
+      "source": "./",
+      "description": "Append-only knowledge sidecar for Claude Code: remember/recall via the athenaeum MCP server plus passive recall hooks, run through a pinned athenaeum release via uv.",
+      "version": "0.26.0",
+      "homepage": "https://github.com/Kromatic-Innovation/athenaeum",
+      "license": "Apache-2.0",
+      "keywords": ["knowledge-management", "memory", "recall", "mcp"]
+    }
+  ]
+}
