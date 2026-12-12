@@ -1,6 +1,6 @@
 {
   "name": "athenaeum",
-  "version": "0.29.0",
+  "version": "0.35.0",
   "description": "Append-only knowledge sidecar for Claude Code: remember/recall via the athenaeum MCP server, plus the passive SessionStart/UserPromptSubmit recall hooks, all run through a pinned athenaeum release via uv -- no system-wide pip install required.",
   "author": {
     "name": "Kromatic Innovation",
@@ -13,8 +13,8 @@
   "userConfig": {
     "knowledgePath": {
       "type": "string",
-      "title": "Knowledge base path",
-      "description": "Where athenaeum reads/writes raw observations and the compiled wiki. Passed to athenaeum serve --path through .mcp.json; created on first start if missing. Default matches athenaeum serve's own --path default (~/knowledge).",
+      "title": "Knowledge base path (default ~/knowledge)",
+      "description": "Optional: leave unset to use ~/knowledge. Where athenaeum reads/writes raw observations and the compiled wiki. Passed to athenaeum serve --path through .mcp.json; created on first start if missing. The default matches athenaeum serve's own --path default.",
       "default": "~/knowledge"
     }
   },

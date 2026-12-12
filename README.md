@@ -51,7 +51,7 @@ file that originates in this repo's staged tree
 (`examples/claude-code-plugin/` in athenaeum). Sync steps are in athenaeum's
 `examples/claude-code-plugin/README.md`.
 
-Vendored from athenaeum commit `7f499c554b249866a0e92c59cbbcc3d6d6508f3b`.
+Vendored from athenaeum commit `47d8792458a04e5a75a93a686478a00d16687554`.
 
 ## License
 
