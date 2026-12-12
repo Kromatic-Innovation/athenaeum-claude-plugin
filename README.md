@@ -87,8 +87,8 @@ MCP connection for about 15 minutes.
 The first session builds the pinned release in the background. If that build is
 killed (closed laptop, reboot), the next session notices the stale lock in
 `~/.cache/athenaeum/claude-code-plugin/`, says so, and restarts the build. The
-build log is `prepare.log` in that directory. To force a clean retry, delete
-`prepare.lock` there.
+build log is `prepare.log` in that directory. To force a clean retry, remove the
+`prepare.lock` directory there.
 
 ### What we could not verify
 
