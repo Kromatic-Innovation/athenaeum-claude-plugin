@@ -244,7 +244,7 @@ verbatim copies from this repo's staged tree (`examples/claude-code-plugin/` in
 athenaeum). Do not edit any of them here; change them in athenaeum and re-sync.
 Sync steps are in athenaeum's `examples/claude-code-plugin/README.md`.
 
-Vendored from athenaeum commit `ad30e790ed1468bc0abd346d3fb46770f9a216bb`.
+Vendored from athenaeum commit `5b564bd5b5f1d5bb2b2e612681eb60804474b6eb`.
 
 ## Issues, contributions and security
 
